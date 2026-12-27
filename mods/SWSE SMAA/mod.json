@@ -1,0 +1,6 @@
+{
+  "name": "SWSE SMAA",
+  "author": "",
+  "version": "1.2.0",
+  "description": "SMAA anti-aliasing: smoother edges than FXAA, without softening the picture or the HUD. Switch on with `features smaa on`."
+}

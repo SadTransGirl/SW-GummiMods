@@ -1,0 +1,3 @@
+# SWSE Shadows settings. Save, then type `mods reload` in the console.
+slope = 3              # higher = less flicker, but shadows can come loose from feet
+offset = 494           # the game's own fixed distance

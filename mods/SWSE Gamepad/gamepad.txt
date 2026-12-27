@@ -1,0 +1,63 @@
+# SWSE Gamepad settings. Change a line, save, then type `pad reload` in the console.
+# Everything after a # is a comment.
+
+# ---- camera ----
+look_speed = 1800      # overall camera speed at full stick. `pad sens 2200` tries a value live
+sens_x = 1.0           # sideways, times look_speed
+sens_y = 0.75          # up and down, times look_speed
+curve = 1.8            # 1 = linear, higher = gentler near the center
+fine = 0.4             # camera speed while the fine-aim button is held
+invert_y = off
+
+# ---- gyro (Steam Input only) ----
+gyro_aim = first       # first = in first person; always; hold = only while LB or the
+                       # "Gyro on / off" button is held; off
+gyro_speed = 2.5       # how far the camera turns for each degree you turn the controller
+                       # LB + right stick click (or R4) switches gyro off and on
+gyro_invert_x = off
+gyro_invert_y = off
+
+# ---- sticks and triggers ----
+analog = on            # tilt sets walking speed; off = eight directions, full speed
+deadzone_left = 0.24
+deadzone_right = 0.15  # raise this if the camera drifts
+trigger = 0.25         # how far to pull before it fires (0.05 - 0.95)
+rumble = 1.0           # vibration strength, 0 = off. `pad rumble` tests it
+
+# ---- buttons (XInput) ----
+# Steam Input layouts are changed in Steam instead: `pad steam`.
+# Actions: jump camera bounty punch shake reload pause inventory zoom fire1 fire2
+#          left right up down select ammoleft ammoright ammoup ammodown
+#          quicksave quickload fine gyro gyro_toggle none
+a = jump, select
+b = reload
+x = bounty
+y = shake
+lb = fine
+rb = zoom
+lt = fire1             # left barrel, spin attack
+rt = fire2             # right barrel, headbutt / sprint
+ls = punch
+rs = camera            # first / third person
+back = inventory
+start = pause
+dup = up, ammoup
+ddown = down, ammodown
+dleft = left, ammoleft
+dright = right, ammoright
+
+# ---- on-screen prompts ----
+prompts = on           # show controller buttons in the game's tutorials instead of keys
+icons = on             # draw the buttons as pictures; off = write their names
+icon_style = auto      # xbox = A B X Y, LT RT; playstation = the PS3 pictures;
+                       # steam = black Steam Controller buttons; auto = by controller
+
+# ---- sources ----
+steam_input = on       # in-game actions through Steam Input
+xinput = on            # plain XInput; also what Steam's "Gamepad" layouts use
+trackpad = 1.0         # speed of the right trackpad (the "Camera (trackpad)" Steam action)
+trackpad_invert_y = off
+
+# ---- keys ----
+# The mod reads your keys from the game's config.txt. To override one:
+# key.zoom = X

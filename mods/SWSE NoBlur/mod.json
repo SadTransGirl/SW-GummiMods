@@ -1,0 +1,6 @@
+{
+  "name": "SWSE NoBlur",
+  "author": "",
+  "version": "1.1.0",
+  "description": "Turns off distance blur (the game's and SWSE's) and the trails lamps leave when you turn. Switch on with `features noblur on`."
+}

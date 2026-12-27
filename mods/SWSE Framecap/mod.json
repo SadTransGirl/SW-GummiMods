@@ -1,0 +1,6 @@
+{
+  "name": "SWSE Framecap",
+  "author": "",
+  "version": "1.0.0",
+  "description": "A frame rate limit that works; the launcher's max fps is ignored by the game. Switch on with `features framecap on`."
+}

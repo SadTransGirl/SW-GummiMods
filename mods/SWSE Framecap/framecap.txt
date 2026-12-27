@@ -1,0 +1,3 @@
+limit = 60     # frames per second, 0 = no limit. `framecap 72` in the console tries one live
+
+# On a 120 Hz screen, 60 or 40 divide evenly and look smoothest with vsync.

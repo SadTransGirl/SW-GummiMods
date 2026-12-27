@@ -1,0 +1,409 @@
+"controller_mappings"
+{
+	"version"		"3"
+	"revision"		"2"
+	"title"		"#title"
+	"description"		"#description"
+	"controller_type"		"controller_neptune"
+	"major_revision"		"0"
+	"minor_revision"		"2"
+	"actions"
+	{
+		"gameplay"
+		{
+			"title"		"Stranger"
+			"legacy_set"		"0"
+			"StickPadGyro"
+			{
+				"move"
+				{
+					"title"		"#move"
+					"input_mode"		"joystick_move"
+				}
+				"look"
+				{
+					"title"		"#look"
+					"input_mode"		"joystick_move"
+				}
+				"look_mouse"
+				{
+					"title"		"#look_mouse"
+					"input_mode"		"absolute_mouse"
+				}
+			}
+			"Button"
+			{
+				"jump"		"#jump"
+				"camera_mode"		"#camera_mode"
+				"bounty"		"#bounty"
+				"punch"		"#punch"
+				"shake"		"#shake"
+				"reload"		"#reload"
+				"pause"		"#pause"
+				"inventory"		"#inventory"
+				"zoom"		"#zoom"
+				"fire_left"		"#fire_left"
+				"fire_right"		"#fire_right"
+				"fine_aim"		"#fine_aim"
+				"ammo_up"		"#ammo_up"
+				"ammo_down"		"#ammo_down"
+				"ammo_left"		"#ammo_left"
+				"ammo_right"		"#ammo_right"
+				"quicksave"		"#quicksave"
+				"quickload"		"#quickload"
+				"gyro_button"		"#gyro_button"
+				"gyro_toggle"		"#gyro_toggle"
+			}
+		}
+	}
+	"action_layers"
+	{
+	}
+	"localization"
+	{
+		"english"
+		{
+			"title"		"Stranger's Wrath HD - SWSE Gamepad"
+			"description"		"In-game actions from the SWSE Gamepad mod, on the original Xbox layout."
+			"move"		"Move"
+			"look"		"Camera (stick)"
+			"look_mouse"		"Camera (trackpad)"
+			"jump"		"Jump / menu select"
+			"camera_mode"		"First / third person"
+			"bounty"		"Action / capture bounty"
+			"punch"		"Punch"
+			"shake"		"Shake off / heal"
+			"reload"		"Reload"
+			"pause"		"Pause"
+			"inventory"		"Inventory"
+			"zoom"		"Zoom"
+			"fire_left"		"Fire left / spin attack"
+			"fire_right"		"Fire right / headbutt"
+			"fine_aim"		"Fine aim (hold)"
+			"ammo_up"		"Menu / ammo up"
+			"ammo_down"		"Menu / ammo down"
+			"ammo_left"		"Menu / ammo left"
+			"ammo_right"		"Menu / ammo right"
+			"quicksave"		"Quick save"
+			"quickload"		"Quick load"
+			"gyro_button"		"Gyro on / off (while held)"
+			"gyro_toggle"		"Gyro on / off (switch)"
+		}
+	}
+	"group"
+	{
+		"id"		"0"
+		"mode"		"four_buttons"
+		"inputs"
+		{
+			"button_a"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay jump"
+						}
+					}
+				}
+			}
+			"button_b"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay reload"
+						}
+					}
+				}
+			}
+			"button_x"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay bounty"
+						}
+					}
+				}
+			}
+			"button_y"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay shake"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"1"
+		"mode"		"dpad"
+		"inputs"
+		{
+			"dpad_north"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay ammo_up"
+						}
+					}
+				}
+			}
+			"dpad_south"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay ammo_down"
+						}
+					}
+				}
+			}
+			"dpad_east"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay ammo_right"
+						}
+					}
+				}
+			}
+			"dpad_west"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay ammo_left"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"2"
+		"mode"		"joystick_move"
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay punch"
+						}
+					}
+				}
+			}
+		}
+		"gameactions"
+		{
+			"gameplay"		"move"
+		}
+	}
+	"group"
+	{
+		"id"		"3"
+		"mode"		"joystick_move"
+		"inputs"
+		{
+			"click"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay camera_mode"
+						}
+					}
+				}
+			}
+		}
+		"gameactions"
+		{
+			"gameplay"		"look"
+		}
+	}
+	"group"
+	{
+		"id"		"4"
+		"mode"		"trigger"
+		"inputs"
+		{
+			"edge"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay fire_left"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"5"
+		"mode"		"trigger"
+		"inputs"
+		{
+			"edge"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay fire_right"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"6"
+		"mode"		"switches"
+		"inputs"
+		{
+			"button_escape"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay pause"
+						}
+					}
+				}
+			}
+			"button_menu"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay inventory"
+						}
+					}
+				}
+			}
+			"left_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay fine_aim"
+						}
+					}
+				}
+			}
+			"right_bumper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay zoom"
+						}
+					}
+				}
+			}
+			"button_back_right_upper"
+			{
+				"activators"
+				{
+					"Full_Press"
+					{
+						"bindings"
+						{
+							"binding"		"game_action gameplay gyro_toggle"
+						}
+					}
+				}
+			}
+		}
+	}
+	"group"
+	{
+		"id"		"7"
+		"mode"		"absolute_mouse"
+		"inputs"
+		{
+		}
+		"gameactions"
+		{
+			"gameplay"		"look_mouse"
+		}
+	}
+	"preset"
+	{
+		"id"		"0"
+		"name"		"gameplay"
+		"group_source_bindings"
+		{
+			"0"		"button_diamond active"
+			"1"		"dpad active"
+			"2"		"joystick active"
+			"3"		"right_joystick active"
+			"4"		"left_trigger active"
+			"5"		"right_trigger active"
+			"6"		"switch active"
+			"7"		"right_trackpad active"
+		}
+	}
+	"settings"
+	{
+	}
+}

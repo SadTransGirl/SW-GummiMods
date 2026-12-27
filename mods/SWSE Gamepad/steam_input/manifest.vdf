@@ -1,0 +1,159 @@
+"Action Manifest"
+{
+	"configurations"
+	{
+		"controller_triton"
+		{
+			"0"
+			{
+				"path"		"steam_controller_2026.vdf"
+			}
+		}
+		"controller_xboxone"
+		{
+			"0"
+			{
+				"path"		"xboxone.vdf"
+			}
+		}
+		"controller_xbox360"
+		{
+			"0"
+			{
+				"path"		"xbox360.vdf"
+			}
+		}
+		"controller_xboxelite"
+		{
+			"0"
+			{
+				"path"		"xboxelite.vdf"
+			}
+		}
+		"controller_ps4"
+		{
+			"0"
+			{
+				"path"		"ps4.vdf"
+			}
+		}
+		"controller_ps5"
+		{
+			"0"
+			{
+				"path"		"ps5.vdf"
+			}
+		}
+		"controller_ps5_edge"
+		{
+			"0"
+			{
+				"path"		"ps5_edge.vdf"
+			}
+		}
+		"controller_switch_pro"
+		{
+			"0"
+			{
+				"path"		"switch_pro.vdf"
+			}
+		}
+		"controller_neptune"
+		{
+			"0"
+			{
+				"path"		"steamdeck.vdf"
+			}
+		}
+		"controller_generic"
+		{
+			"0"
+			{
+				"path"		"generic.vdf"
+			}
+		}
+	}
+	"actions"
+	{
+		"gameplay"
+		{
+			"title"		"Stranger"
+			"legacy_set"		"0"
+			"StickPadGyro"
+			{
+				"move"
+				{
+					"title"		"#move"
+					"input_mode"		"joystick_move"
+				}
+				"look"
+				{
+					"title"		"#look"
+					"input_mode"		"joystick_move"
+				}
+				"look_mouse"
+				{
+					"title"		"#look_mouse"
+					"input_mode"		"absolute_mouse"
+				}
+			}
+			"Button"
+			{
+				"jump"		"#jump"
+				"camera_mode"		"#camera_mode"
+				"bounty"		"#bounty"
+				"punch"		"#punch"
+				"shake"		"#shake"
+				"reload"		"#reload"
+				"pause"		"#pause"
+				"inventory"		"#inventory"
+				"zoom"		"#zoom"
+				"fire_left"		"#fire_left"
+				"fire_right"		"#fire_right"
+				"fine_aim"		"#fine_aim"
+				"ammo_up"		"#ammo_up"
+				"ammo_down"		"#ammo_down"
+				"ammo_left"		"#ammo_left"
+				"ammo_right"		"#ammo_right"
+				"quicksave"		"#quicksave"
+				"quickload"		"#quickload"
+				"gyro_button"		"#gyro_button"
+				"gyro_toggle"		"#gyro_toggle"
+			}
+		}
+	}
+	"action_layers"
+	{
+	}
+	"localization"
+	{
+		"english"
+		{
+			"title"		"Stranger's Wrath HD - SWSE Gamepad"
+			"description"		"In-game actions from the SWSE Gamepad mod, on the original Xbox layout."
+			"move"		"Move"
+			"look"		"Camera (stick)"
+			"look_mouse"		"Camera (trackpad)"
+			"jump"		"Jump / menu select"
+			"camera_mode"		"First / third person"
+			"bounty"		"Action / capture bounty"
+			"punch"		"Punch"
+			"shake"		"Shake off / heal"
+			"reload"		"Reload"
+			"pause"		"Pause"
+			"inventory"		"Inventory"
+			"zoom"		"Zoom"
+			"fire_left"		"Fire left / spin attack"
+			"fire_right"		"Fire right / headbutt"
+			"fine_aim"		"Fine aim (hold)"
+			"ammo_up"		"Menu / ammo up"
+			"ammo_down"		"Menu / ammo down"
+			"ammo_left"		"Menu / ammo left"
+			"ammo_right"		"Menu / ammo right"
+			"quicksave"		"Quick save"
+			"quickload"		"Quick load"
+			"gyro_button"		"Gyro on / off (while held)"
+			"gyro_toggle"		"Gyro on / off (switch)"
+		}
+	}
+}

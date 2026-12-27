@@ -1,0 +1,6 @@
+{
+  "name": "SWSE Shadows",
+  "author": "",
+  "version": "1.0.0",
+  "description": "Stops shadows flickering in stripes on hats, cloth and walls. Switch on with `features shadows on`."
+}

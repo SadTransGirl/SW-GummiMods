@@ -1,0 +1,6 @@
+{
+  "name": "SWSE Gamepad",
+  "author": "",
+  "version": "0.8.0",
+  "description": "Controller support: Steam Input actions and XInput, with separate triggers, vibration and gyro. Switch on with `features gamepad on`."
+}

@@ -1,0 +1,2 @@
+# SWSE SMAA settings. Save, then type `mods reload` in the console.
+quality = high         # high or ultra (finds fainter edges, costs a little more)
