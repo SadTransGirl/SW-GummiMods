@@ -1,3 +1,5 @@
-# SWSE Shadows settings. Save, then type `mods reload` in the console.
 slope = 3              # higher = less flicker, but shadows can come loose from feet
 offset = 494           # the game's own fixed distance
+res = 512              # side of the shadow pictures: 512 (the game's own), 1024, 2048 or 4096
+layers = 0             # 16 = the 1.2 way of drawing shine and relief layers; 0 = as the game does
+water = 512            # side of the pictures the water mirrors: 512 (the game's own), 1024, 2048 or 4096

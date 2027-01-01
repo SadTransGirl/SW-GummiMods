@@ -1,0 +1,6 @@
+{
+  "name": "SWSE Foliage Fix",
+  "author": "",
+  "version": "2.0.0",
+  "description": "Plants sway about their roots, and nothing else moves. Switch on with `features foliagefix on`, then `features foliage on`."
+}
